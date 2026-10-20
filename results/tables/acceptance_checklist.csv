@@ -1,0 +1,16 @@
+check,value,pass
+Heart localisation (CV): ROI keeps >= 90% of myocardium in every patient,"min coverage 100.0%, median centre error 2.0 mm",True
+Heart localisation (EMIDEC): ROI keeps >= 90% of myocardium in >= 95% of cases,"median 100.0%, 19/100 cases below 90%, fallback 33",False
+Heart localisation (MyoPS): ROI keeps >= 90% of myocardium in >= 95% of cases,"median 100.0%, 19/45 cases below 90%, fallback 1",False
+Labelled LGE patients (scar-positive),45 (33),True
+Experiment grid complete,129/225 runs,False
+Mean Teacher + shape prior > UNet (sup.) @ 10% (Holm p<0.05),"Δ=0.023 [0.006, 0.043], p_holm=0.161",False
+Mean Teacher + shape prior > Mean Teacher @ 10% (Holm p<0.05),"Δ=0.005 [-0.020, 0.038], p_holm=0.885",False
+Mean Teacher + shape prior > UNet + shape prior @ 10% (Holm p<0.05),"Δ=0.013 [-0.018, 0.042], p_holm=0.885",False
+Mean Teacher + shape prior > UNet (sup.) @ 25% (Holm p<0.05),"Δ=0.001 [-0.020, 0.022], p_holm=1",False
+Mean Teacher + shape prior > Mean Teacher @ 25% (Holm p<0.05),"Δ=-0.003 [-0.023, 0.018], p_holm=1",False
+Mean Teacher + shape prior > UNet + shape prior @ 25% (Holm p<0.05),"Δ=0.000 [-0.033, 0.037], p_holm=1",False
+"Cascade helps: UNet with heart crop > UNet, no heart crop @ 10% (Holm p<0.05)","Δ=0.017 [-0.010, 0.041], p_holm=0.142",False
+"Cascade helps: UNet with heart crop > UNet, no heart crop @ 25% (Holm p<0.05)","Δ=0.014 [-0.015, 0.042], p_holm=0.651",False
+"Cascade helps: UNet with heart crop > UNet, no heart crop @ 100% (Holm p<0.05)","Δ=-0.007 [-0.038, 0.024], p_holm=0.734",False
+Gap vs UNet positive at lowest budget and wider than at 100%,"[0.023, 0.001, -0.004, -0.007] (low→high %)",True

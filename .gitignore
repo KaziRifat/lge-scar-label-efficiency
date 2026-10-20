@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+_synthetic/
+_smoke_out/
+moscar_smoke_out/
+moscar_out/
+_moscar_extract/
+analysis/out/
+*.nii
+*.nii.gz
+*.npz
+*.pt
