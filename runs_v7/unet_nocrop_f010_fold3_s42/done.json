@@ -1,0 +1,1 @@
+{"tag": "unet_nocrop_f010_fold3_s42", "method": "unet_nocrop", "frac": 0.1, "fold": 3, "seed": 42, "best_val": 0.39023047981377856, "iters_run": 3000, "n_labeled": 4, "n_unlabeled": 28, "minutes": 8.783306101957956}

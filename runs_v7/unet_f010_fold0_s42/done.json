@@ -1,0 +1,1 @@
+{"tag": "unet_f010_fold0_s42", "method": "unet", "frac": 0.1, "fold": 0, "seed": 42, "best_val": 0.46198224791453896, "iters_run": 3000, "n_labeled": 4, "n_unlabeled": 28, "minutes": 3.7461437304814655}

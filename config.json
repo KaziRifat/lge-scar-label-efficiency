@@ -1,0 +1,134 @@
+{
+  "out_dir": "/kaggle/working/moscar",
+  "lge_splits": [
+    "TR",
+    "VAL",
+    "TST"
+  ],
+  "cine_splits": [
+    "TR",
+    "VAL",
+    "TST"
+  ],
+  "pair_csv": null,
+  "min_paired": 15,
+  "lge_lv": 1,
+  "lge_myo": 2,
+  "lge_scar": 3,
+  "lge_rv": 4,
+  "cine_myo": 1,
+  "cine_lv": 2,
+  "cine_rv": 3,
+  "cine_T": null,
+  "cine_layout": null,
+  "spacing": 1.0,
+  "crop": 384,
+  "roi": 160,
+  "roi_margin": 16,
+  "loc_width": 16,
+  "loc_iters": 1500,
+  "loc_down": 2,
+  "fov_aug_p": 0.3,
+  "mt_strong": true,
+  "exclude_burden_ge": 95.0,
+  "n_bins": 36,
+  "flow_win": 64,
+  "pl_center": 0.45,
+  "pl_temp": 0.2,
+  "prior_source": "none",
+  "thin_variant": "sector",
+  "thin_levels": 5,
+  "thin_bins": 36,
+  "norm_lvef_min": 50.0,
+  "thin_abs_lo": 4.0,
+  "thin_abs_hi": 7.0,
+  "motion_source": "seg",
+  "angle_mirror": false,
+  "z_flip": false,
+  "continue_if_gate_b_fails": false,
+  "width": 32,
+  "batch": 16,
+  "lr": 0.001,
+  "wd": 1e-05,
+  "iters": 3000,
+  "val_every": 150,
+  "patience": 8,
+  "warmup_frac": 0.2,
+  "min_iter_frac": 0.5,
+  "scar_oversample": 0.5,
+  "w_motion": 1.0,
+  "w_mt": 1.0,
+  "w_sdf": 0.1,
+  "w_myo": 1.0,
+  "ema": 0.99,
+  "conf_gamma": 1.0,
+  "amp": true,
+  "tta": true,
+  "folds": 5,
+  "n_val": 4,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "label_fracs": [
+    1.0,
+    0.5,
+    0.25,
+    0.1
+  ],
+  "curve_methods": [
+    "unet",
+    "mt",
+    "mt_sdf"
+  ],
+  "ref_method": "mt_sdf",
+  "fig_methods": [
+    "unet",
+    "mt",
+    "mt_sdf"
+  ],
+  "ablation_methods": [
+    "unet_sdf"
+  ],
+  "nocrop_methods": [
+    "unet_nocrop"
+  ],
+  "nocrop_fracs": [
+    0.1,
+    0.25,
+    1.0
+  ],
+  "nocrop_size": 256,
+  "nocrop_seeds": [
+    42
+  ],
+  "ablation_fracs": [
+    0.25,
+    0.1
+  ],
+  "time_budget_h": 11.0,
+  "stage": "full",
+  "pilot_folds": [
+    0,
+    1,
+    2
+  ],
+  "pilot_fracs": [
+    0.25,
+    0.1
+  ],
+  "pilot_methods": [
+    "unet",
+    "mt",
+    "mt_sdf"
+  ],
+  "ext_methods": [
+    "unet",
+    "unet_sdf",
+    "mt",
+    "mt_sdf"
+  ],
+  "ext_fp_ml": 0.5,
+  "n_boot": 2000
+}

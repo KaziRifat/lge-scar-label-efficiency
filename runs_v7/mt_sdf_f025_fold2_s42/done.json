@@ -1,0 +1,1 @@
+{"tag": "mt_sdf_f025_fold2_s42", "method": "mt_sdf", "frac": 0.25, "fold": 2, "seed": 42, "best_val": 0.44594890995394104, "iters_run": 3000, "n_labeled": 8, "n_unlabeled": 24, "minutes": 5.710667371749878}
